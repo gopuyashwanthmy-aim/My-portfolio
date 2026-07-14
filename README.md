@@ -4,23 +4,23 @@ A dynamic, modern portfolio website built with HTML, CSS, and JavaScript. Showca
 
 ## Features
 
-✨ **Modern Design**
+ **Modern Design**
 - Sleek dark theme with gradient accents
 - Smooth animations and transitions
 - Fully responsive layout
 
-📱 **Responsive**
+ **Responsive**
 - Mobile-first design
 - Works perfectly on all screen sizes
 - Hamburger menu for mobile navigation
 
-🎨 **Interactive Elements**
+ **Interactive Elements**
 - Project filtering system
 - Smooth scrolling navigation
 - Contact form
 - Project showcase with hover effects
 
-🚀 **Performance**
+ **Performance**
 - Optimized CSS and JavaScript
 - Fast loading times
 - No external dependencies (except Font Awesome icons)
@@ -130,16 +130,4 @@ You can deploy to:
 - [ ] Add animation on project cards
 - [ ] Add PDF resume download
 
-## License
 
-This project is open source and available under the MIT License.
-
-## Support
-
-For issues or suggestions, please open an issue or contact me through the portfolio.
-
----
-
-**Happy coding!** 🚀
-
-Created with ❤️ by Yashwanth
